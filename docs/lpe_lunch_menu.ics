@@ -9,7 +9,7 @@ X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:lpe-lunch-20261214@lpe-mealviewer.local
-DTSTAMP:20261215T072630Z
+DTSTAMP:20261216T044112Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Calzone\, Cheeseburger / Yogurt\, Cheese\, w/ Banana Bread Plate +1
@@ -22,19 +22,19 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lpe-lunch-20261215@lpe-mealviewer.local
-DTSTAMP:20261215T072630Z
+DTSTAMP:20261216T044112Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:PBJ\, 2.6 oz & Cheese / Seasoned Chicken Fajita
 DESCRIPTION:Entrees: PBJ\, 2.6 oz & Cheese\, Seasoned Chicken Fajita\nBread
- s/Grains: Seasoned Brown Rice\, 1/2 cup\, Mini Loaf- Blueberry\, WG\nVegeta
- bles: Pinto Beans\, 1/2 cup\, Pinto Beans\, Steamed Corn\, 1/2 cup\nFruits:
-  Strawberry Cup\nMilk: Assorted Milk
+ s/Grains: Seasoned Brown Rice\, 1/2 cup\, Mini Loaf  Banana\nVegetables: Pi
+ nto Beans\, 1/2 cup\, Pinto Beans\, Steamed Corn\, 1/2 cup\nFruits: Strawbe
+ rry Cup\nMilk: Assorted Milk
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lpe-lunch-20261216@lpe-mealviewer.local
-DTSTAMP:20261215T072630Z
+DTSTAMP:20261216T044112Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Turkey Sausage Patty\, Scrambled Eggs and Croissant / Egg\, Muffin\
@@ -46,19 +46,19 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lpe-lunch-20261217@lpe-mealviewer.local
-DTSTAMP:20261215T072630Z
+DTSTAMP:20261216T044112Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Holiday Turkey Slices / PBJ\, 2.6 oz & Cheese
 DESCRIPTION:Entrees: Holiday Turkey Slices\, PBJ\, 2.6 oz & Cheese\nBreads/
  Grains: Mini Loaf- Blueberry\, WG\, Sugar Cookie 1.2oz\nVegetables: Potatoe
- s\, Mashed\, Green Beans& Corn fresh 1/2c\nFruits: Strawberry Kiwi Juice\, 
- Fruit Juice Blend\, Apple Juice\nMilk: Assorted Milk
+ s\, Mashed\, Green Beans & Corn medley\, 1/2 cup\nFruits: Strawberry Kiwi J
+ uice\, Fruit Juice Blend\, Apple Juice\nMilk: Assorted Milk
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lpe-lunch-20261218@lpe-mealviewer.local
-DTSTAMP:20261215T072630Z
+DTSTAMP:20261216T044112Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Four Cheese Pizza Slice / Turkey & American Croissant
@@ -69,7 +69,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lpe-lunch-20270105@lpe-mealviewer.local
-DTSTAMP:20261215T072630Z
+DTSTAMP:20261216T044112Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Turkey Barbacoa Birria Nachos w/shredded cheese / Yogurt\, Cheese\,
@@ -81,7 +81,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lpe-lunch-20270106@lpe-mealviewer.local
-DTSTAMP:20261215T072630Z
+DTSTAMP:20261216T044112Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Buttermilk Pancakes w/ Turkey Sausage / Egg\, Muffin\, Cheese\, & A
@@ -93,7 +93,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lpe-lunch-20270107@lpe-mealviewer.local
-DTSTAMP:20261215T072630Z
+DTSTAMP:20261216T044112Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Mac and Cheese / Grilled Chicken Breast Salad
@@ -105,7 +105,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lpe-lunch-20270108@lpe-mealviewer.local
-DTSTAMP:20261215T072630Z
+DTSTAMP:20261216T044112Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Four Cheese Pizza Slice / Bento Box w/Pepperoni\, Cheese\, Marinara
@@ -117,7 +117,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lpe-lunch-20270111@lpe-mealviewer.local
-DTSTAMP:20261215T072630Z
+DTSTAMP:20261216T044112Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Eisenberg Beef Hot Dog on WG Bun / Hummus Cup with Cheese & Corn To
@@ -130,7 +130,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lpe-lunch-20270112@lpe-mealviewer.local
-DTSTAMP:20261215T072630Z
+DTSTAMP:20261216T044112Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:BBQ Chicken Drumstick / Yogurt & Cheese Cool Pack
@@ -141,26 +141,26 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lpe-lunch-20270113@lpe-mealviewer.local
-DTSTAMP:20261215T072630Z
+DTSTAMP:20261216T044112Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Tangerine Chicken / Popcorn Chicken Salad
 DESCRIPTION:Entrees: Tangerine Chicken\, Popcorn Chicken Salad\nBreads/Grai
- ns: Vegetable Fried Brown Rice\, 1/2 cup\nVegetables: Steamed Broccoli\, Cu
- cumber Salad\nFruits: Mixed Berry Fruit Cup\nMilk: Assorted Milk
+ ns: Vegetable Fried Brown Rice\, 1/2 cup\nVegetables: Steamed Broccoli\, 1/
+ 2 cup\, Cucumber Salad\nFruits: Mixed Berry Fruit Cup\nMilk: Assorted Milk
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lpe-lunch-20270114@lpe-mealviewer.local
-DTSTAMP:20261215T072630Z
+DTSTAMP:20261216T044112Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Cheeseburger / Hamburger\, 2.0 oz +3 more
 DESCRIPTION:Entrees: Cheeseburger\, Hamburger\, 2.0 oz\, Impossible Burger\
  , PBJ Sandwich Box\, Turkey Bacon Cheeseburger\nBreads/Grains: Chicken Egg 
- Roll\nVegetables: Vegetarian Baked Beans\, 24 Hour Zesty Pickles\nFruits: S
- trawberry Kiwi Juice\, Fruit Juice Blend\, Apple Juice\, Orange Juice\nMilk
- : Assorted Milk
+ Roll\nVegetables: Vegetarian Baked Beans\, 24 Hour Zesty Pickles\, 1/2 cup\
+ nFruits: Strawberry Kiwi Juice\, Fruit Juice Blend\, Apple Juice\, Orange J
+ uice\nMilk: Assorted Milk
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
