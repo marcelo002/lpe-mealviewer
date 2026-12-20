@@ -8,20 +8,8 @@ X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:lpe-lunch-20261216@lpe-mealviewer.local
-DTSTAMP:20261219T152430Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:Turkey Sausage Patty\, Scrambled Eggs and Croissant / Egg\, Muffin\
- , Cheese\, & Apples Box
-DESCRIPTION:Entrees: Turkey Sausage Patty\, Scrambled Eggs and Croissant\, 
- Egg\, Muffin\, Cheese\, & Apples Box\nVegetables: Harvest  Treats Veg Juice
- \, Garden Side Salad\nFruits: Fresh Orange\nMilk: Assorted Milk
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:lpe-lunch-20261217@lpe-mealviewer.local
-DTSTAMP:20261219T152430Z
+DTSTAMP:20261220T153600Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Holiday Turkey Slices / PBJ\, 2.6 oz & Cheese
@@ -33,7 +21,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lpe-lunch-20261218@lpe-mealviewer.local
-DTSTAMP:20261219T152430Z
+DTSTAMP:20261220T153600Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Four Cheese Pizza Slice / Turkey & American Croissant +1 more
@@ -46,7 +34,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lpe-lunch-20270105@lpe-mealviewer.local
-DTSTAMP:20261219T152430Z
+DTSTAMP:20261220T153600Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Turkey Barbacoa Birria Nachos w/shredded cheese / Yogurt\, Cheese\,
@@ -58,7 +46,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lpe-lunch-20270106@lpe-mealviewer.local
-DTSTAMP:20261219T152430Z
+DTSTAMP:20261220T153600Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Buttermilk Pancakes w/ Turkey Sausage / Egg\, Muffin\, Cheese\, & A
@@ -70,7 +58,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lpe-lunch-20270107@lpe-mealviewer.local
-DTSTAMP:20261219T152430Z
+DTSTAMP:20261220T153600Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Mac and Cheese / Grilled Chicken Breast Salad
@@ -82,7 +70,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lpe-lunch-20270108@lpe-mealviewer.local
-DTSTAMP:20261219T152430Z
+DTSTAMP:20261220T153600Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Four Cheese Pizza Slice / Bento Box w/Pepperoni\, Cheese\, Marinara
@@ -94,7 +82,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lpe-lunch-20270111@lpe-mealviewer.local
-DTSTAMP:20261219T152430Z
+DTSTAMP:20261220T153600Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Eisenberg Beef Hot Dog on WG Bun / Hummus Cup with Cheese & Corn To
@@ -107,7 +95,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lpe-lunch-20270112@lpe-mealviewer.local
-DTSTAMP:20261219T152430Z
+DTSTAMP:20261220T153600Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:BBQ Chicken Drumstick / Yogurt & Cheese Cool Pack
@@ -118,7 +106,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lpe-lunch-20270113@lpe-mealviewer.local
-DTSTAMP:20261219T152430Z
+DTSTAMP:20261220T153600Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Tangerine Chicken / Popcorn Chicken Salad
@@ -129,7 +117,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lpe-lunch-20270114@lpe-mealviewer.local
-DTSTAMP:20261219T152430Z
+DTSTAMP:20261220T153600Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Cheeseburger / Hamburger\, 2.0 oz +3 more
@@ -142,7 +130,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lpe-lunch-20270115@lpe-mealviewer.local
-DTSTAMP:20261219T152430Z
+DTSTAMP:20261220T153600Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:PizzaBoli / Stuffed Cheesy Breadstick +3 more
@@ -151,6 +139,19 @@ DESCRIPTION:Entrees: PizzaBoli\, Stuffed Cheesy Breadstick\, Turkey & Ameri
  n WG Bun\nVegetables: Marinara Dipping Sauce Cup\, Garden Side Salad\nFruit
  s: Fresh Tangerine\, Fresh Apple Slices\, Applesauce 4.5 oz\, Applesauce\, 
  Birthday Cake 4.5 oz\, Red Delicious Apple\nMilk: Assorted Milk
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lpe-lunch-20270119@lpe-mealviewer.local
+DTSTAMP:20261220T153600Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Chicken Enchilada Empanada / Calzone\, Cheeseburger +1 more
+DESCRIPTION:Entrees: Chicken Enchilada Empanada\, Calzone\, Cheeseburger\, 
+ Yogurt\, Cheese\, w/ Banana Bread Plate\nVegetables: Pinto Beans\, 1/2 cup\
+ , Salsa Dipping Cup\, Shredded Lettuce Cup\, Pinto Beans\nFruits: Applesauc
+ e 4.5 oz\, Applesauce\, Strawberry 4.5 oz\, Diced Pear Cup\, Mix Fruit Cup\
+ nMilk: Assorted Milk
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
